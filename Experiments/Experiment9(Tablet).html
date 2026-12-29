@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Product Grid - Mobile</title>
+  <title>Responsive Product Grid</title>
   <style>
     * {
       box-sizing: border-box;
@@ -13,22 +13,23 @@
     }
 
     body {
-      background-color: #f4f4f4;
+      background-color: white;
       padding: 20px;
+      text-align: center;
     }
 
-    h2 {
-      text-align: center;
+    h1 {
       margin-bottom: 20px;
+      font-size: 24px;
       color: #222;
     }
 
-    /* Mobile layout: 1 product card per row */
+    /* Default Desktop View: 4 cards per row */
     .product-grid {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 15px;
-      max-width: 400px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 1000px;
       margin: 0 auto;
     }
 
@@ -36,8 +37,7 @@
       background-color: #ffffff;
       border: 1px solid #ddd;
       border-radius: 8px;
-      padding: 16px;
-      text-align: center;
+      padding: 20px;
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     }
 
@@ -50,23 +50,30 @@
 
     .card h3 {
       font-size: 18px;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
       color: #333;
     }
 
     .card p {
       font-size: 14px;
       color: #666;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
     .price {
       font-weight: bold;
       color: #000;
-      font-size: 15px;
+      font-size: 16px;
     }
 
-    /* Media query for mobile screens (<= 600px) */
+    /* Tablet View (<= 1024px): 2 product cards per row */
+    @media (max-width: 1024px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile View (<= 600px): 1 product card per row */
     @media (max-width: 600px) {
       .product-grid {
         grid-template-columns: 1fr;
@@ -76,7 +83,7 @@
 </head>
 <body>
 
-  <h2>Responsive Product Grid</h2>
+  <h1>Responsive Product Grid</h1>
 
   <div class="product-grid">
     <div class="card">
