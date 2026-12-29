@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase Mobile Navbar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Georgia, serif;
+    }
+
+    /* Main Navbar Container */
+    .navbar {
+      background-color: #222222;
+      color: #ffffff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 25px;
+      flex-wrap: wrap;
+    }
+
+    /* Brand Logo */
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    /* Hide the actual checkbox */
+    #menu-toggle {
+      display: none;
+    }
+
+    /* Hamburger Icon */
+    .hamburger {
+      font-size: 26px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* Right Side Actions (Cart & Login) */
+    .nav-actions {
+      display: flex;
+      gap: 20px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .nav-actions a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    /* Dropdown Menu Links (Hidden by default) */
+    .nav-links {
+      display: none;
+      width: 100%;
+      flex-direction: column;
+      align-items: center;
+      background-color: #333333;
+      margin-top: 15px;
+      padding: 15px 0;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    /* Show menu when checkbox is checked */
+    #menu-toggle:checked ~ .nav-links {
+      display: flex;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">ShopEase</div>
+
+    <!-- Hidden Checkbox + Hamburger Label -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+    <!-- Right-side Cart and Login -->
+    <div class="nav-actions">
+      <a href="#">Cart &#128722;</a>
+      <a href="#">Login</a>
+    </div>
+
+    <!-- Collapsible Navigation Links -->
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+<!--Name:-Madhusudan Chaurasiya-->
+    <!--Admission No:- 2026B15310256-->
+    <!--Branch:-AIML(04)-->
+</body>
+</html>
