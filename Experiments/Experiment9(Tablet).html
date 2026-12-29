@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Product Grid</title>
+  <title>Responsive Product Grid - Tablet</title>
   <style>
     * {
       box-sizing: border-box;
@@ -13,77 +13,68 @@
     }
 
     body {
-      background-color: white;
+      background-color: #f4f4f4;
       padding: 20px;
-      text-align: center;
     }
 
-    h1 {
+    h2 {
+      text-align: center;
       margin-bottom: 20px;
-      font-size: 24px;
       color: #222;
     }
 
-    /* Default Desktop View: 4 cards per row */
+    /* Default Desktop Layout (4 columns) */
     .product-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 20px;
-      max-width: 1000px;
+      max-width: 1024px;
       margin: 0 auto;
     }
 
-    .card {
-      background-color: #ffffff;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      padding: 20px;
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    }
-
-    .card img {
-      width: 100%;
-      max-width: 120px;
-      height: auto;
-      margin-bottom: 10px;
-    }
-
-    .card h3 {
-      font-size: 18px;
-      margin-bottom: 8px;
-      color: #333;
-    }
-
-    .card p {
-      font-size: 14px;
-      color: #666;
-      margin-bottom: 10px;
-    }
-
-    .price {
-      font-weight: bold;
-      color: #000;
-      font-size: 16px;
-    }
-
-    /* Tablet View (<= 1024px): 2 product cards per row */
+    /* Tablet Screen Layout (<= 1024px): 2 product cards per row */
     @media (max-width: 1024px) {
       .product-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
 
-    /* Mobile View (<= 600px): 1 product card per row */
-    @media (max-width: 600px) {
-      .product-grid {
-        grid-template-columns: 1fr;
-      }
+    .card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .card img {
+      width: 60px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+      color: #111;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 14px;
+      color: #000;
     }
   </style>
 </head>
 <body>
 
-  <h1>Responsive Product Grid</h1>
+  <h2>Responsive Product Grid</h2>
 
   <div class="product-grid">
     <div class="card">
@@ -114,9 +105,8 @@
       <div class="price">₹999</div>
     </div>
   </div>
-  <!--Name:-Madhusudan Chaurasiya-->
-    <!--Admission No:- 2026B15310256-->
-    <!--Branch:-AIML(04)-->
-
+ <!--Name:-Madhusudan Chaurasiya-->
+       <!--Admission No:- 2026B15310256-->
+       <!--Branch:-AIML(04)-->
 </body>
 </html>
