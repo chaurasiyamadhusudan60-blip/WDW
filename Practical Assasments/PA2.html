@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopEasy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: white;
+        }
+        .header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: 30px auto;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .product-image {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            color:blue;
+        }
+         .product-title{
+            margin: 10px 0 5px;
+            font-size: 16px;
+        }
+         .description{
+            color: #666;
+            font-size: 12px;
+            margin: 0 0 10px;
+        }
+        .price {
+            color: blue;
+            font-weight: bold;
+        }
+        .old-price {
+            color: grey;
+            text-decoration: line-through;
+            font-size: 13px;
+            margin-left: 5px;
+        }
+        .add-cart {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .star-rating {
+      font-size: 40px;
+    }
+    .yellow-star {
+      color: yellow;
+      text-shadow: 0 0 2px yellow; /* Optional outline so yellow is easy to see on white backgrounds */
+    }
+    .grey-star {
+      color: lightgrey;
+    }
+        @media (max-width: 420px) {
+            .product-image {
+                height: 160px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">ShopEasy</div>
+    <div class="card">
+        <img src=data:image/jpeg;base64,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>
+        <h3>Classic Cotton T-Shirt</h3>
+        <p>Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+        <div>
+            <span class="price">₹799</span>
+            <span class="old-price">₹1,199</span>
+        </div>
+        <button class="add-cart">Add to Cart</button>
+       <div class="star-rating">
+    <span class="yellow-star">&#9733;</span>
+    <span class="yellow-star">&#9733;</span>
+    <span class="yellow-star">&#9733;</span>
+    <span class="yellow-star">&#9733;</span>
+    <span class="grey-star">&#9733;</span>
+    <p>4.0/5</p>
+  </div>
+    </div>
+     <!--Name:-Madhusudan Chaurasiya-->
+    <!--Admission No:- 2026B15310256-->
+    <!--Branch:-AIML(04)-->
+</body>
+</html>
